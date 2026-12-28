@@ -30,7 +30,9 @@ function useSoundPlayer() {
       return;
     }
 
-    const audio = new Audio(sound.audioSrc);
+    const audio = new Audio(
+  `${import.meta.env.BASE_URL}${sound.audioSrc.replace(/^\/+/, '')}`
+);
 
     audio.volume = volume;
     audioRef.current = audio;
