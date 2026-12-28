@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react';
 import './SandmanHawking.css';
 
-import sandmanIdle from '../assets/sandman-idle.png';
-import sandmanSpeaking from '../assets/sandman-speaking.png';
-import sandmanExcited from '../assets/sandman-excited.png';
-import sandmanListening from '../assets/sandman-listening.png';
+import sandmanIdle from '../assets/sandman-idle.webp';
+import sandmanSpeaking from '../assets/sandman-speaking.webp';
+import sandmanExcited from '../assets/sandman-excited.webp';
+import sandmanListening from '../assets/sandman-listening.webp';
 
 const moodImages = {
   idle: sandmanIdle,
